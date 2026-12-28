@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "syncedAt": "2026-12-27T00:28:17.565Z",
+  "syncedAt": "2026-12-28T00:47:20.451Z",
   "sourceRepo": "slimmo2005-gif/ukraine-territory-data",
   "branch": "master",
   "daily": [
@@ -261,7 +261,8 @@
     "2026-12-23",
     "2026-12-24",
     "2026-12-25",
-    "2026-12-26"
+    "2026-12-26",
+    "2026-12-27"
   ],
   "weekly": [
     "2022-02-07",
@@ -490,7 +491,7 @@
   ],
   "yearly": [],
   "stats": {
-    "dailyDownloaded": 258,
+    "dailyDownloaded": 259,
     "weeklyDownloaded": 223,
     "yearlyDownloaded": 0
   }
